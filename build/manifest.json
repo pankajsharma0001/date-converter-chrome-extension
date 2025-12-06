@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"date-converter","version":"1.0.0","action":{"default_popup":"index.html"},"icons":{"16":"icon-16.png"},"host_permissions":["http://localhost/*"],"content_security_policy":{"extension_pages":"script-src 'self' 'wasm-unsafe-eval' http://localhost:*; object-src 'self';"}}
